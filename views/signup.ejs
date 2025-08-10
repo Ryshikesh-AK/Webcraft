@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="signup.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h2>Sign Up</h2>
+      <form action="/signup" method="POST" id="signup-form">
+        <div class="input-group">
+          <input type="text" name="name" id="name" placeholder="Full Name" required />
+        </div>
+        <div class="input-group">
+          <input type="email" name="email" id="email" placeholder="Email Address" required />
+        </div>
+        <div class="input-group">
+          <input type="password" name="password" id="password" placeholder="Password" required />
+          <small id="password-strength"></small>
+        </div>
+
+        <div id="password-requirements" style="display: none;">
+         <p id="lower" class="invalid">At least <b>one lowercase letter</b></p>
+         <p id="upper" class="invalid">At least <b>one uppercase letter</b></p>
+         <p id="number" class="invalid">At least <b>one number</b></p>
+         <p id="length" class="invalid">Minimum <b>8 characters</b></p>
+       </div>
+
+        <button type="submit" id="signup-btn" disabled>Create Account</button>
+
+      </form>
+    </div>
+    
+  </div>
+  
+
+
+  <script src="/validation.js"></script>
+</body>
+</html>
